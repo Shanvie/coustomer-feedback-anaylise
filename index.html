@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Customer Feedback Analysis System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Customer Feedback Analysis System</h1>
+
+<div class="container">
+
+    <form id="feedbackForm">
+        <input type="text" id="name" placeholder="Customer Name" required>
+
+        <textarea id="feedback" placeholder="Enter feedback..." required></textarea>
+
+        <select id="rating">
+            <option value="5">⭐⭐⭐⭐⭐</option>
+            <option value="4">⭐⭐⭐⭐</option>
+            <option value="3">⭐⭐⭐</option>
+            <option value="2">⭐⭐</option>
+            <option value="1">⭐</option>
+        </select>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+    <div class="dashboard">
+        <h2>Analytics</h2>
+        <p>Total Feedback: <span id="total">0</span></p>
+        <p>Positive: <span id="positive">0</span></p>
+        <p>Neutral: <span id="neutral">0</span></p>
+        <p>Negative: <span id="negative">0</span></p>
+    </div>
+
+</div>
+
+<h2>Feedback Records</h2>
+<input type="text" id="search" placeholder="Search feedback...">
+
+<ul id="feedbackList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
