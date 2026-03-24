@@ -8,6 +8,10 @@ else if(f.sentiment.includes("Negative")) neg++;
 else neu++;
 });
 
+document.getElementById("pos").textContent = pos;
+document.getElementById("neu").textContent = neu;
+document.getElementById("neg").textContent = neg;
+
 new Chart(document.getElementById("chart"),{
 type:"bar",
 data:{

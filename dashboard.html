@@ -2,14 +2,46 @@
 <html>
 <head>
 <title>Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
 </head>
 
 <body>
 
-<h1>Feedback Analytics Dashboard</h1>
+<div class="dashboard-header">
+Customer Feedback Analytics Dashboard
+</div>
 
-<canvas id="chart" width="400" height="200"></canvas>
+<div class="dashboard-container">
+
+<div class="stats">
+    <div class="card">
+        <h3>Positive</h3>
+        <p id="pos">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Neutral</h3>
+        <p id="neu">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Negative</h3>
+        <p id="neg">0</p>
+    </div>
+</div>
+
+<div class="chart-box">
+    <canvas id="chart"></canvas>
+</div>
+
+<a href="index.html">
+<button class="back-btn">⬅ Back</button>
+</a>
+
+</div>
 
 <script src="dashboard.js"></script>
 
